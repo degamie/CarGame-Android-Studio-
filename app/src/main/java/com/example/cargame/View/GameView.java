@@ -23,6 +23,7 @@ import javax.swing.KeyStroke;
 import javax.swing.SwingUtilities;
 import javax.swing.Timer;
 public class GameView extends JPanel{
+
     void existsbyplayerwidth(int playerwidth){
         if(playerwidth>0)getplayerwidth(playerwidth);
         else getplayerwidth(0);
