@@ -1,4 +1,4 @@
-//WID(4/12/2026)(Sarthak Mittal(DegamieSign)(GameView(scalebyplayerwidth))
+//WID(6/12/2026)(Sarthak Mittal(DegamieSign)(GameView(scalebyplayerwidth))
 import java.awt.BasicStroke;
 import java.awt.Color;
 import java.awt.Dimension;
@@ -23,6 +23,9 @@ import javax.swing.KeyStroke;
 import javax.swing.SwingUtilities;
 import javax.swing.Timer;
 public class GameView extends JPanel{
+    void updatebyplayerwidth(int playerwidth){
+        getbyplayerwidth(playerwidth)+setPlayerWidth(playerwidth)+1;
+    }
     void scalebyplayerwidth( int playerwidth){
         playerwidth*=1;
     }
