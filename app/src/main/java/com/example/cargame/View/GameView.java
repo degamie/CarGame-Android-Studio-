@@ -1,4 +1,4 @@
-//WID(6/12/2026)(Sarthak Mittal(DegamieSign)(GameView(scalebyplayerwidth))
+//WID(7/12/2026)(Sarthak Mittal(DegamieSign)(GameView(scalebyplayerwidth))
 import java.awt.BasicStroke;
 import java.awt.Color;
 import java.awt.Dimension;
@@ -23,6 +23,18 @@ import javax.swing.KeyStroke;
 import javax.swing.SwingUtilities;
 import javax.swing.Timer;
 public class GameView extends JPanel{
+    Logger log;
+     void handlebyplayerheight(int playerheight){
+         try{
+             getplayerHieght(playerheight)+=setplayerHeight(playerheight);
+         }
+         catch (Exception e){
+             e.printStacktrace();
+         }
+         finally{
+             log.info("Player Height has been handled,pls adjust its shape"+playerheight);
+         }
+     }
     void updatebyplayerwidth(int playerwidth){
         getbyplayerwidth(playerwidth)+setPlayerWidth(playerwidth)+1;
     }
