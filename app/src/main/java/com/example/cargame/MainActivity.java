@@ -1,4 +1,4 @@
-//(7/12/2026)(Sarthak Mittal)(DegamieSign)(MainA#ctivity(GameActivity#obj   )
+//(10/12/2026)(Sarthak Mittal)(DegamieSign)(MainA#ctivity(GameActivity#obj   )
 package com.example.cargame;
 
 import android.os.Bundle;
@@ -12,6 +12,9 @@ import com.example.cargame.View.GameView;
 import com.google.androidgamesdk.GameActivity;
 
 public class MainActivity extends GameActivity implements ModelTypes{
+    void updatebymodeltype(ModelTypes modelTypes){
+        getmodeltypes(modelTypes)+setModelTypes(modelTypes)+1;
+    }
     void existsbygameactivity(GameActivity gameActivity){
         if(gameActivity!=null)getgameactivity(gameActivity);
         else getgameacitivity(null);
