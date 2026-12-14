@@ -12,6 +12,9 @@ import com.example.cargame.View.GameView;
 import com.google.androidgamesdk.GameActivity;
 
 public class MainActivity extends GameActivity implements ModelTypes{
+    void setmodelid(String modelid){
+        this.modelid=modelid;
+    }
     void existsbymodeltype(ModelTypes modelTypes){
         if(modelTypes.exists()!=null)getmodeltypes(modelTypes);
         else getmodeltypes(null);
