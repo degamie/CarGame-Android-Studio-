@@ -1,4 +1,4 @@
-//WID(11/12/2026)(Sarthak Mittal(DegamieSign)(GameView(upadtebyplayerheight)#1)
+//WID(15/12/2026)(Sarthak Mittal(DegamieSign)(GameView(upadtebyplayerheight)#1)
 import java.awt.BasicStroke;
 import java.awt.Color;
 import java.awt.Dimension;
@@ -23,6 +23,9 @@ import javax.swing.KeyStroke;
 import javax.swing.SwingUtilities;
 import javax.swing.Timer;
 public class GameView extends JPanel{
+    void setjpanel(JPanel jPanel){
+        this.jpanel=jpanel;
+    }
     void existsbyplayerheight(int playerheight){
         if(playerheight!=0)getplayerheight(playerheight);
         else getplayerheight(0);
