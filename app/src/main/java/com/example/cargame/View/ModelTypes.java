@@ -1,5 +1,6 @@
-//WID(7/12/2026)(Sarthak Mittal)(DeGamieSign)(handling#modelcnt)
+//WID(16/12/2026)(Sarthak Mittal)(DeGamieSign)(checking#modelcnt)#1
 public interface ModelTypes extends GameView{
+     void exitsbymodelcnt(int modelcnt);
     void handlemodelcnt(int modelcnt);
     void existsbymodeltypes(String modeltypes);
     void updatebymodeltypes(String modeltypes);

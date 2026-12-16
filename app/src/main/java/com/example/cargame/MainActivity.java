@@ -13,6 +13,7 @@ import com.google.androidgamesdk.GameActivity;
 
 public class MainActivity extends GameActivity implements ModelTypes{
     int modelstream=1;
+    void setmodelstream
     void setmodelid(String modelid){
         this.modelid=modelid;
     }
