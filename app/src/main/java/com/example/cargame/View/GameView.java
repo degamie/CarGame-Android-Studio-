@@ -23,7 +23,7 @@ import javax.swing.KeyStroke;
 import javax.swing.SwingUtilities;
 import javax.swing.Timer;
 public class GameView extends JPanel{
-    void
+
     void setjpanel(JPanel jPanel){
         this.jpanel=jpanel;
     }

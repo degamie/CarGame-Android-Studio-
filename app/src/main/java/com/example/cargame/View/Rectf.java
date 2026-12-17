@@ -1,4 +1,4 @@
-//WID(27/11/2026)(Sarthak Mittal)(DegamieSign)(Rectf(turnonbluetooth)#Impl.
+//WID(17/12/2026)(Sarthak Mittal)(DegamieSign)(Rectf(#Updatebluetooth)#1
 
 import android.app.GameManager;
 import android.graphics.RectF;
@@ -7,6 +7,9 @@ import android.view.Window;
 import com.example.cargame.MainActivity;
 
 public class Rectf extends MainActivity {
+    void updatebybluetoooth(BleManager bleManager){
+        getBleManager(bleManager)+setBleManager(bleManager)+1;
+    }
     void setmainactivity(MainActivity mainActivity){
         this.mainActivity=mainActivity;
     }
@@ -14,7 +17,7 @@ GameView gameView;
 void setGameView(GameView gameView){
     this.gameView=gameView;
 }
-    void turnonbluetooth(BleManager){
+    void turnonbluetooth(BleManager bleManager){
         if(bleManager.switchonn()==true)getBleManager(bleManager);
         else getBleManager(false);
     }
