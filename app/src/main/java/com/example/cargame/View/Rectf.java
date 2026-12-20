@@ -1,4 +1,4 @@
-//WID(17/12/2026)(Sarthak Mittal)(DegamieSign)(Rectf(#Updatebluetooth)#1
+//WID(20/12/2026)(Sarthak Mittal)(DegamieSign)(Rectf(#Update#activtity)
 
 import android.app.GameManager;
 import android.graphics.RectF;
@@ -7,6 +7,9 @@ import android.view.Window;
 import com.example.cargame.MainActivity;
 
 public class Rectf extends MainActivity {
+    void updatebyactivity(MainActivity mainactivity){
+        getactivity(mainactivity)+setmainactivity(mainactivity)+1;
+    }
     void updatebybluetoooth(BleManager bleManager){
         getBleManager(bleManager)+setBleManager(bleManager)+1;
     }
