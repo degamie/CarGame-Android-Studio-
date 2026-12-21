@@ -1,4 +1,4 @@
-//(15/12/2026)(Sarthak Mittal)(DegamieSign)(MainA#ctivity(GameActivity#obj   )
+//(21/12/2026)(Sarthak Mittal)(DegamieSign)(MainA#ctivity(#updating#modelstream#1).1
 package com.example.cargame;
 
 import android.os.Bundle;
@@ -13,7 +13,10 @@ import com.google.androidgamesdk.GameActivity;
 
 public class MainActivity extends GameActivity implements ModelTypes{
     int modelstream=1;
-    void setmodelstream
+    void setmodelstream;
+    void updatebymodelstream( int modelstream){
+        getModelstream(modelstream)+setmodelstream(modelstream)+1;
+    }
     void setmodelid(String modelid){
         this.modelid=modelid;
     }
