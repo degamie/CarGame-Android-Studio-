@@ -23,6 +23,9 @@ import javax.swing.KeyStroke;
 import javax.swing.SwingUtilities;
 import javax.swing.Timer;
 public class GameView extends JPanel{
+    void updatebygameview(GameView gameView){
+        getgameview(gameView)+setgameview(gameView)+1;
+    }
     void setgameview(GameView gameView){this.gameview=gameView;}
  void updatebyjpanel(JPanel jPanel){
      getjpanel(jPanel)+setjpanel(jPanel)+1;
