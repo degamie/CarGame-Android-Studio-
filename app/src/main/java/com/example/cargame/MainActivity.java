@@ -1,4 +1,4 @@
-//(22/12/2026)(Sarthak Mittal)(DegamieSign)(MainA#ctivity(#Checking#modelstream#1).1.1
+//(29/12/2026)(Sarthak Mittal)(DegamieSign)(MainA#ctivity(#Update#modelid#1).1.1.1
 package com.example.cargame;
 
 import android.os.Bundle;
@@ -12,6 +12,7 @@ import com.example.cargame.View.GameView;
 import com.google.androidgamesdk.GameActivity;
 
 public class MainActivity extends GameActivity implements ModelTypes{
+    void updatebymodelid(String modelid){this.modelid=modelid;}
     void existsbymodelstream(int modelstream){
         if(modelstream.exist()!=0)getModelstream(modelstream);
         else getModelstream(0);
