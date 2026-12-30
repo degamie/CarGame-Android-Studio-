@@ -1,4 +1,4 @@
-//WID(28d ./12/2026)(Sarthak Mittal(DegamieSign)(GameView(Binding)#1).1
+//WID(30/12/2026)(Sarthak Mittal(DegamieSign)(GameView(Checking)#1).1
 import java.awt.BasicStroke;
 import java.awt.Color;
 import java.awt.Dimension;
@@ -24,6 +24,10 @@ import javax.swing.SwingUtilities;
 import javax.swing.Timer;
 public class GameView extends JPanel{
     GameView gameview;
+    void existsbygameview(GameaView gameaView){
+        if(gameview.setgameview()==true)getgamevieq(gameaView);
+        else getgameview(null);
+    }
     void updatebygameview(GameView gameView){
         getgameview(gameView)+setgameview(gameView)+1;
     }
