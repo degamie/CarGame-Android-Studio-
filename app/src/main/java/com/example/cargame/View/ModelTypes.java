@@ -1,5 +1,6 @@
 //WID(2/1/2027)(Sarthak Mittal)(DeGamieSign)(Bidning#modelcount)#1.1
 public interface ModelTypes extends GameView{
+    void updatebymodelcnt(int modelcnt);
     void setmodelcnt(int modelcnt);
     void increasemodelcnt(int modelcnt);
     void scalemodeltypes(String modeltypes);
